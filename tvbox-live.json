@@ -4,18 +4,9 @@
   "parses": [],
   "lives": [
     {
-      "name": "综合直播(央视+卫视+地方·多线)",
+      "name": "央视频道(CCTV1-17+5+·多线)",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-      "epg": "http://epg.51zmt.top:8000/e.xml",
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "playerType": 2
-    },
-    {
-      "name": "综合直播备用(央视+卫视)",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/115937252/tvbox-live@8836d399e578f03fdd6c81ddaa38c2e5fe13b5c9/cctv.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml",
       "ua": "okhttp/3.8.1",
       "timeout": 20,
