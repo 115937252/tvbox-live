@@ -1,0 +1,35 @@
+{
+  "spider": "",
+  "sites": [],
+  "parses": [],
+  "lives": [
+    {
+      "name": "综合直播(央视+卫视+地方)",
+      "type": 0,
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+      "epg": "https://peterhchina.github.io/iptv/EPG.xml",
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "playerType": 2
+    },
+    {
+      "name": "全部IPv4合集",
+      "type": 0,
+      "url": "https://peterhchina.github.io/iptv/IPTV-V4.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml",
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "playerType": 2
+    },
+    {
+      "name": "公益公网合集",
+      "type": 0,
+      "url": "https://yonsm.github.io/IPTV/lists.m3u8",
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "playerType": 2
+    }
+  ],
+  "rules": [],
+  "ads": []
+}
