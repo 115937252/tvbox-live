@@ -140,7 +140,7 @@
       "timeout": 20
     },
     {
-      "name": "央视频道(CCTV1-17+5+·多线)",
+      "name": "📺央视频道(CCTV1-17+5+·多线)",
       "playerType": 2,
       "url": "https://cdn.jsdelivr.net/gh/115937252/tvbox-live@8836d399e578f03fdd6c81ddaa38c2e5fe13b5c9/cctv.m3u",
       "type": 0,
@@ -149,9 +149,9 @@
       "timeout": 20
     },
     {
-      "name": "全量频道(卫视+地方·上游聚合)",
+      "name": "📡卫视频道(省级卫视·无地方台)",
       "playerType": 2,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/115937252/tvbox-live@69e8ce29e813774404f54b4341e4ae742b7492c5/satellite.m3u",
       "type": 0,
       "epg": "http://epg.51zmt.top:8000/e.xml",
       "ua": "okhttp/3.8.1",
